@@ -142,7 +142,7 @@ flowchart LR
     A["Claude Code / Codex / Gemini / Grok / DeepSeek …"]
   end
 
-  Clients <-- "直连或 relay" --> D
+  Clients <-->|"直连或 relay"| D
   D --- Plugins
   D --- A
   WB -- "HTTP + 口令" --> APP

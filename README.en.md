@@ -125,7 +125,7 @@ flowchart LR
     A["Claude Code / Codex / Gemini / Grok / DeepSeek …"]
   end
 
-  Clients <-- "direct or relay" --> D
+  Clients <-->|"direct or relay"| D
   D --- Plugins
   D --- A
   WB -- "HTTP + passcode" --> APP
