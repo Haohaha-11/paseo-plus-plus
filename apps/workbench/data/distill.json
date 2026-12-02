@@ -1,0 +1,35 @@
+{
+  "weeklyQuota": {
+    "candidatesTarget": 20,
+    "verifiedTarget": 8,
+    "notesTarget": 4,
+    "actionsTarget": 2
+  },
+  "sources": [
+    {
+      "id": "s-1",
+      "name": "arXiv cs.CV",
+      "channel": "arXiv / 论文",
+      "tier": "核心池",
+      "score": 80,
+      "cadence": "每天",
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "note": "只看标题和图 1"
+    }
+  ],
+  "items": [
+    {
+      "id": "i-1",
+      "title": "一个值得复现的方法",
+      "sourceChannel": "arXiv / 论文",
+      "sourceUrl": "https://arxiv.org/",
+      "stage": "filter",
+      "signalScore": 70,
+      "insight": "思路简单，代码已开源。",
+      "targetOutput": "知识库",
+      "createdAt": "2026-12-01"
+    }
+  ],
+  "people": [],
+  "learning": []
+}

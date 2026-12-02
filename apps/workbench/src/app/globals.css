@@ -1,0 +1,304 @@
+@import "tailwindcss";
+@source not "../../data";
+
+/* Theme switch lives on <html data-theme="light|dark">. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Semantic palette (light defaults). Utilities such as text-ink, bg-veil/[0.04],
+ * border-line, bg-well/60 read these variables, so overriding them under
+ * [data-theme="dark"] re-skins every page without touching markup.
+ */
+@theme {
+  --color-ink: #1d1b16;          /* primary text */
+  --color-ink-2: #4a4639;        /* secondary text */
+  --color-ink-3: #7b7565;        /* muted text */
+  --color-ink-4: #a9a291;        /* faint text / disabled */
+  --color-paper: #fbfaf5;        /* text on ink-filled buttons */
+  --color-veil: #2b2617;         /* subtle tints & hairlines (used with /opacity) */
+  --color-well: #ffffff;         /* inputs, overlays (used with /opacity) */
+  --color-surface: #fbf9f1;      /* opaque popovers */
+  --color-accent: #4257c9;       /* ocean periwinkle */
+  --color-accent-strong: #2c3fa6;
+  --color-lemon: #e6f04a;
+  --color-lemon-ink: #1b1d06;
+  --color-tangerine: #ff8a3d;
+  --color-tangerine-ink: #2a1203;
+  --color-onyx: #121212;
+  --color-lilac: #d9d3ff;
+  --color-lilac-ink: #221a5c;
+  --color-mint: #c9eedd;
+  --color-mint-ink: #0c3d2c;
+
+  --font-display: var(--font-outfit), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+html[data-theme="dark"] {
+  --color-ink: #f3f1ea;
+  --color-ink-2: #c5c1b4;
+  --color-ink-3: #8d887b;
+  --color-ink-4: #5d594f;
+  --color-paper: #121212;
+  --color-veil: #ffffff;
+  --color-well: #0b0c10;
+  --color-surface: #16171c;
+  --color-accent: #9fb2ff;
+  --color-accent-strong: #c4d0ff;
+  --color-onyx: #1b1c21;
+  color-scheme: dark;
+}
+
+html {
+  color-scheme: light;
+  /* chart series: validated pair (income / expense) per surface */
+  --chart-income: #1baf7a;
+  --chart-expense: #eb6834;
+}
+html[data-theme="dark"] {
+  --chart-income: #199e70;
+  --chart-expense: #d95926;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  color: var(--color-ink);
+  font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Display type: light geometric sans (used by legacy .font-editorial too). */
+.font-display,
+.font-editorial {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+
+.font-hand {
+  font-family: var(--font-hand), "Kaiti SC", "STKaiti", "KaiTi", cursive;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ---------- Ambient backdrop ---------- */
+body {
+  background-color: #f3efe2;
+}
+html[data-theme="dark"] body {
+  background-color: #0a0b0f;
+}
+
+.ocean-backdrop {
+  position: relative;
+  isolation: isolate;
+}
+.ocean-backdrop::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(60% 50% at 12% 8%, rgba(255, 236, 150, 0.55), transparent 70%),
+    radial-gradient(50% 45% at 88% 12%, rgba(214, 205, 255, 0.45), transparent 70%),
+    radial-gradient(70% 60% at 70% 100%, rgba(255, 214, 170, 0.35), transparent 70%),
+    url("/bg/ambient-light.jpg") center / cover no-repeat,
+    #f3efe2;
+}
+.ocean-backdrop::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(250, 247, 236, 0.42);
+}
+html[data-theme="dark"] .ocean-backdrop::before {
+  background:
+    radial-gradient(55% 45% at 10% 0%, rgba(90, 110, 220, 0.22), transparent 70%),
+    radial-gradient(45% 40% at 92% 8%, rgba(255, 160, 80, 0.10), transparent 70%),
+    url("/bg/ambient-dark.jpg") center / cover no-repeat,
+    #0a0b0f;
+}
+html[data-theme="dark"] .ocean-backdrop::after {
+  background: rgba(8, 9, 13, 0.62);
+}
+
+/* ---------- Glass surfaces ---------- */
+.panel,
+.panel-hero,
+.panel-interactive,
+.glass {
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 26px;
+  backdrop-filter: blur(22px) saturate(1.25);
+  -webkit-backdrop-filter: blur(22px) saturate(1.25);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 18px 40px -26px rgba(74, 62, 30, 0.35);
+}
+.panel-hero {
+  background: rgba(255, 255, 255, 0.62);
+}
+.panel-interactive {
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms ease,
+    background 220ms ease;
+}
+.panel-interactive:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 26px 50px -28px rgba(74, 62, 30, 0.45);
+}
+
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .panel-hero,
+html[data-theme="dark"] .panel-interactive,
+html[data-theme="dark"] .glass {
+  background: rgba(24, 25, 31, 0.58);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 22px 46px -28px rgba(0, 0, 0, 0.9);
+}
+html[data-theme="dark"] .panel-hero {
+  background: rgba(28, 29, 36, 0.66);
+}
+html[data-theme="dark"] .panel-interactive:hover {
+  background: rgba(34, 35, 43, 0.72);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.09) inset,
+    0 28px 54px -28px rgba(0, 0, 0, 0.95);
+}
+
+/* Small glass chip used over imagery */
+.glass-chip {
+  background: rgba(40, 28, 60, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+html[data-theme="dark"] .glass-chip {
+  background: rgba(10, 12, 20, 0.35);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+/* ---------- Colour-block cards (lemon / tangerine / onyx) ---------- */
+.block-lemon {
+  background: var(--color-lemon);
+  color: var(--color-lemon-ink);
+  border-radius: 26px;
+  box-shadow: 0 20px 40px -26px rgba(120, 130, 0, 0.55);
+}
+.block-tangerine {
+  background: var(--color-tangerine);
+  color: var(--color-tangerine-ink);
+  border-radius: 26px;
+  box-shadow: 0 20px 40px -26px rgba(200, 80, 0, 0.55);
+}
+.block-onyx {
+  background: var(--color-onyx);
+  color: #f3f1ea;
+  border-radius: 26px;
+  box-shadow: 0 24px 48px -26px rgba(0, 0, 0, 0.6);
+}
+html[data-theme="dark"] .block-onyx {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.block-lilac {
+  background: var(--color-lilac);
+  color: var(--color-lilac-ink);
+  border-radius: 26px;
+  box-shadow: 0 20px 40px -26px rgba(80, 60, 180, 0.5);
+}
+.block-mint {
+  background: var(--color-mint);
+  color: var(--color-mint-ink);
+  border-radius: 26px;
+  box-shadow: 0 20px 40px -26px rgba(20, 110, 80, 0.45);
+}
+
+/* Print-like textures for charts inside colour blocks */
+.pattern-dots {
+  background-image: radial-gradient(currentColor 1.1px, transparent 1.3px);
+  background-size: 7px 7px;
+}
+.pattern-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    currentColor 0 1.5px,
+    transparent 1.5px 6px
+  );
+}
+.pattern-fade {
+  background-image: linear-gradient(180deg, transparent 0%, currentColor 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle section entrance */
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-rise {
+  animation: riseIn 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Slim scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(60, 50, 20, 0.18);
+  border-radius: 999px;
+}
+html[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+::selection {
+  background: rgba(230, 240, 74, 0.55);
+  color: #1b1d06;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise,
+  .panel-interactive {
+    animation: none;
+    transition: none;
+  }
+}

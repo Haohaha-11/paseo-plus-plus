@@ -1,0 +1,6 @@
+{
+  "requirements": { "paseo": ">=0.17.3" },
+  "name": "鲸鱼娘桌宠桥接",
+  "id": "whale-pet-bridge",
+  "description": "把 agent 工作、等待确认、完成和失败状态写入 ~/.paseo/whale-pet/state.json，供桌面鲸鱼娘读取。"
+}

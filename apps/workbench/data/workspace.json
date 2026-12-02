@@ -1,0 +1,71 @@
+{
+  "owner": {
+    "name": "Your Name",
+    "handle": "your-github",
+    "tagline": "做研究，也做工具。",
+    "heroLyric": "把一天，放进一个应用里",
+    "githubProfileUrl": "https://github.com/your-github",
+    "workbenchRepoUrl": "https://github.com/Haohaha-11/paseo-plus-plus"
+  },
+  "homepage": {
+    "liveUrl": "https://your-github.github.io",
+    "repoUrl": "https://github.com/your-github/your-github.github.io",
+    "resumeRepoUrl": "",
+    "deployBranch": "main",
+    "lastChecked": "2026-12-01",
+    "checklist": [
+      {
+        "id": "hp-1",
+        "label": "更新近期动态",
+        "done": false,
+        "section": "内容"
+      },
+      {
+        "id": "hp-2",
+        "label": "检查论文链接",
+        "done": true,
+        "section": "链接"
+      }
+    ]
+  },
+  "feishu": {
+    "diaryTitle": "我的日记",
+    "diaryUrl": "",
+    "diaryDocToken": "",
+    "wikiTitle": "我的知识库",
+    "wikiUrl": "",
+    "projectsUrl": "",
+    "wikiSpaceId": "",
+    "syncMode": "manual-link"
+  },
+  "quickLinks": [
+    {
+      "id": "ql-1",
+      "label": "个人主页",
+      "category": "主页",
+      "url": "https://your-github.github.io",
+      "note": "对外主页"
+    },
+    {
+      "id": "ql-2",
+      "label": "arXiv 今日",
+      "category": "科研",
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "note": "每天扫一眼"
+    }
+  ],
+  "tomorrowChecklist": [
+    {
+      "id": "tc-1",
+      "title": "写完实验周报",
+      "module": "日记",
+      "done": false
+    },
+    {
+      "id": "tc-2",
+      "title": "整理两篇论文笔记",
+      "module": "知识库",
+      "done": false
+    }
+  ]
+}

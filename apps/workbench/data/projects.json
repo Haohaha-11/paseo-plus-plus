@@ -1,0 +1,15 @@
+[
+  {
+    "id": "p-1",
+    "name": "paseo-plus-plus",
+    "repoUrl": "https://github.com/Haohaha-11/paseo-plus-plus",
+    "visibility": "PUBLIC",
+    "category": "Agent / 工程",
+    "status": "进行中",
+    "language": "TypeScript",
+    "updatedAt": "2026-12-01",
+    "description": "集成到 Paseo 里的个人工作台。",
+    "nextMilestone": "写更多插件",
+    "pinned": true
+  }
+]

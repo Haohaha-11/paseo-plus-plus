@@ -1,0 +1,77 @@
+{
+  "collectedAt": "2026-12-01",
+  "identity": {
+    "nameZh": "你的名字",
+    "nameEn": "Your Name",
+    "handle": "your-github",
+    "headline": "一句话介绍自己",
+    "thesis": "你在做的事 — 为什么做",
+    "bio": "在这里写几句自我介绍。",
+    "location": "",
+    "school": "",
+    "program": "",
+    "period": ""
+  },
+  "facts": [
+    {
+      "id": "f-1",
+      "label": "方向",
+      "value": "AI",
+      "hint": "改成你自己的"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t-1",
+      "period": "2026",
+      "title": "开始用 Paseo",
+      "org": "",
+      "detail": "",
+      "kind": "里程碑"
+    }
+  ],
+  "publications": [],
+  "interests": [
+    "AI 工具"
+  ],
+  "learning": [
+    "乐理"
+  ],
+  "skills": [
+    {
+      "id": "sk-1",
+      "group": "语言",
+      "items": [
+        "TypeScript",
+        "Python"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "l-1",
+      "label": "GitHub",
+      "value": "your-github",
+      "url": "https://github.com/your-github"
+    }
+  ],
+  "github": {
+    "repos": 0,
+    "privateRepos": 0,
+    "publicRepos": 0,
+    "followers": 0,
+    "since": "",
+    "languages": []
+  },
+  "memories": [
+    {
+      "id": "m-1",
+      "category": "习惯",
+      "text": "每天早上先看 AI 早报。",
+      "source": "手动添加",
+      "createdAt": "2026-12-01"
+    }
+  ],
+  "sources": [],
+  "gaps": []
+}

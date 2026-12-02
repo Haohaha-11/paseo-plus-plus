@@ -1,0 +1,9 @@
+{
+  "id": "haoceanlab",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  },
+  "name": "Haoceanlab",
+  "description": "个人工作台：首页、今日计划、记账，以及「输入」模块（AI 早报、雅思、乐理），每天用百炼（DashScope 兼容接口）自动更新。"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "remote-files",
+  "name": "远程文件",
+  "description": "像 VS Code Remote 一样浏览和打开 Paseo 所连主机上的文件：侧栏文件树、只读查看器（行号/跳行/图片/Markdown），并接管聊天里打不开的路径链接。",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  }
+}

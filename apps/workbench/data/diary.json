@@ -1,0 +1,15 @@
+[
+  {
+    "id": "d-1",
+    "date": "2026-12-01",
+    "title": "把工作台接进 Paseo",
+    "mood": "spark",
+    "tags": [
+      "Paseo",
+      "插件"
+    ],
+    "summary": "工作台作为插件跑在 Paseo 里，手机上也能看。",
+    "nextAction": "补 README",
+    "syncedToFeishu": false
+  }
+]

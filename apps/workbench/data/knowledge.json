@@ -1,0 +1,15 @@
+[
+  {
+    "id": "k-1",
+    "title": "Paseo 插件开发笔记",
+    "category": "代码与工具",
+    "sourceUrl": "https://github.com/getpaseo/paseo",
+    "tags": [
+      "Paseo",
+      "插件"
+    ],
+    "status": "整理中",
+    "updatedAt": "2026-12-01",
+    "summary": "client / server 两端入口、设置页、斜杠命令和侧栏的写法。"
+  }
+]

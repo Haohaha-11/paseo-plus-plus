@@ -1,0 +1,9 @@
+{
+  "id": "paseo-workspace-zones",
+  "name": "Workspace Zones",
+  "description": "Adds 置顶区, 待会仔细看, 继续推进, and user-created named zones alongside Paseo's default workspace status groups, with drag-and-drop organization across all zones.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.3"
+  }
+}

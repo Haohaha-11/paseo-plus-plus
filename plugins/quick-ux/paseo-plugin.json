@@ -1,0 +1,9 @@
+{
+  "id": "paseo-quick-ux",
+  "name": "Paseo Quick UX",
+  "description": "Double-click to rename workspaces and agent/terminal tabs, plus copy Workspace ID from context menu, Command Center, and /wsid.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.3"
+  }
+}

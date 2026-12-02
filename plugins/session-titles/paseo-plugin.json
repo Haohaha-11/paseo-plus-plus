@@ -1,0 +1,8 @@
+{
+  "requirements": {
+    "paseo": ">=0.17.3"
+  },
+  "name": "会话自动命名",
+  "id": "session-titles",
+  "description": "用本机 Codex CLI 按首条消息和工作区生成「[分类] 对象：动作」格式的会话标题。"
+}
