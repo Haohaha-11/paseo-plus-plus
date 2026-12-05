@@ -1,0 +1,24 @@
+[submodule "community-plugins/better-paseo"]
+	path = community-plugins/better-paseo
+	url = https://github.com/RoundRedDot/better-paseo.git
+[submodule "community-plugins/paseo-sidechat"]
+	path = community-plugins/paseo-sidechat
+	url = https://github.com/Moyf/paseo-sidechat.git
+[submodule "community-plugins/paseo-annotations"]
+	path = community-plugins/paseo-annotations
+	url = https://github.com/neunzig-zehn/paseo-annotations.git
+[submodule "community-plugins/paseo-doc-viewer"]
+	path = community-plugins/paseo-doc-viewer
+	url = https://github.com/nkwib/paseo-doc-viewer.git
+[submodule "community-plugins/paseo-kit"]
+	path = community-plugins/paseo-kit
+	url = https://github.com/a31521424/paseo-kit.git
+[submodule "community-plugins/paseo-accounts"]
+	path = community-plugins/paseo-accounts
+	url = https://github.com/jgreys/paseo-accounts.git
+[submodule "community-plugins/paseo-math"]
+	path = community-plugins/paseo-math
+	url = https://github.com/hoeunsu3/paseo-math.git
+[submodule "community-plugins/gpambrozio-paseo-plugins"]
+	path = community-plugins/gpambrozio-paseo-plugins
+	url = https://github.com/gpambrozio/paseo-plugins.git

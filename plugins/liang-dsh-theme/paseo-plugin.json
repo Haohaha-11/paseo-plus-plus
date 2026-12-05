@@ -1,0 +1,5 @@
+{
+  "id": "liang-dsh",
+  "name": "Liang · DSH",
+  "requirements": { "paseo": ">=0.16.0" }
+}

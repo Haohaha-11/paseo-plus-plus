@@ -1,0 +1,50 @@
+idle	待机呼吸休闲	idle
+look	东张西望	idle
+hum	悠闲哼歌	idle
+stretch	超大伸懒腰	idle
+cube	原地专心玩魔方	idle
+tap	原地敲击桌面互动	idle
+squat	原地重力下蹲压缩	idle
+yawn	哈欠连天	idle
+car	原地蹲下玩玩具汽车	idle
+bubble	鲸鱼吐泡泡特效	idle
+curtsy	女仆屈膝礼仪	idle
+spin	小幅度原地 360 度旋转展示	idle
+snack	偷吃零食被抓住	idle
+game	玩游戏气急败坏	idle
+tail	用鲸鱼尾巴拍打地面	idle
+jolt	打瞌睡被惊醒	idle
+token	偷吃Token	idle
+sneeze	打喷嚏	idle
+tea	喝奶茶	idle
+sweep	女仆扫除	idle
+sign	空白举牌	idle
+notfish	举牌不是大肥鱼	idle
+bored	闲得无聊打游戏	idle
+float	原地漂浮踏步	idle
+jump	原地跳跃抓碎头顶物品	idle
+walk	螃蟹走路	special
+nap	原地小憩沉眠	special
+start	开始工作	work
+working	认真工作	work
+thinking	工作思考	work
+slacking	工作摸鱼	work
+caught	摸鱼被抓	work
+late	长时间工作看表	work
+done	工作结束	special
+interrupted	工作被打扰	special
+waiting	看表叹气	special
+error	被吓一跳（炸毛）	special
+react	点击回应 - 开心跃动	special
+shy	点击回应 - 害羞惊讶	special
+grumpy	点击回应 - 傲娇生气（侧身展示）	special
+drag	被鼠标拖拽悬空反馈	special
+feed	吃小鱼干	special
+doze	睡觉第一段	special
+asleep	睡觉第二段	special
+wake	睡觉第三段	special
+sleepy	睡眼惺忪	special
+lunch	吃盒饭	special
+drowsy	迷糊犯困	special
+weather	看天气	special
+wallet	翻钱包	special
